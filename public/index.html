@@ -1,0 +1,117 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Job Board</title>
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0 auto;
+      max-width: 760px;
+      padding: 24px;
+      background: #f7f8fa;
+      color: #222;
+    }
+
+    h1, h2 {
+      color: #222;
+    }
+
+    input {
+      font-size: 16px;
+      padding: 12px;
+      width: 100%;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      padding: 0;
+    }
+
+    li {
+      list-style: none;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin: 12px 0;
+      padding: 16px;
+    }
+
+    .job-title {
+      font-size: 17px;
+      font-weight: bold;
+    }
+
+    .job-details {
+      color: #666;
+      margin: 8px 0;
+    }
+
+    button {
+      border: none;
+      padding: 9px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .save-btn {
+      background: #2563eb;
+      color: white;
+    }
+
+    .remove-btn {
+      background: #dc2626;
+      color: white;
+    }
+
+    button:disabled {
+      background: #999;
+      cursor: not-allowed;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    #message {
+      color: #b91c1c;
+      min-height: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Job Board</h1>
+
+  <section>
+    <h2>Available Jobs</h2>
+
+    <input
+      id="search"
+      type="text"
+      placeholder="Search by title, company or location"
+    />
+
+    <ul id="jobs"></ul>
+  </section>
+
+  <section>
+    <h2>Saved Jobs</h2>
+
+    <ul id="saved-jobs"></ul>
+  </section>
+
+  <p id="message" role="status" aria-live="polite"></p>
+
+  <script type="module" src="/app.js"></script>
+
+</body>
+</html>
